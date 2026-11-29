@@ -2,8 +2,7 @@
 name = "ui-loom-css"
 description = "A Silk UI app written in Loom and styled with a plain CSS stylesheet: silk dev, silk build"
 version = "0.1.0"
-silk-version = "0.1.0-dev.100+8f42b4e7342a"
-kind = "library"
+silk-version = "0.1.0-dev.105+95d20d265711"
 exports = ["app"]
 
 # The app is the app module: silkui generates the host that opens it, taking Loom's hosts

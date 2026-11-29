@@ -1,7 +1,6 @@
 [package]
 name = "library"
 version = "0.1.0"
-silk-version = "0.1.0-dev.100+8f42b4e7342a"
+silk-version = "0.1.0-dev.105+95d20d265711"
 description = "A library package with one function and its test"
-kind = "library"
 exports = ["lib"]
